@@ -1,6 +1,7 @@
 # Composite builds and the `gradle.lifecycle` API
 
 https://docs.gradle.org/current/userguide/isolated_projects.html#new_gradle_lifecycle_callbacks
+
 https://github.com/gradle/gradle/issues/36461
 
 It doesn't seem possible to reference a plugin provided by an included build (`build-logic`) in the main build's 
